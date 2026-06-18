@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sayaka DNI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Quicksand',sans-serif;
+    color:white;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+        180deg,
+        #8ecbff 0%,
+        #b8e2ff 45%,
+        #e8f8ff 100%
+    );
+}
+
+.bubble{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.25);
+    animation:float 15s infinite linear;
+}
+
+.b1{
+    width:80px;
+    height:80px;
+    left:10%;
+    bottom:-100px;
+}
+
+.b2{
+    width:50px;
+    height:50px;
+    left:75%;
+    bottom:-100px;
+    animation-duration:10s;
+}
+
+.b3{
+    width:120px;
+    height:120px;
+    left:50%;
+    bottom:-100px;
+    animation-duration:18s;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.15);
+    border:1px solid rgba(255,255,255,.4);
+    border-radius:30px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,0,0,.1);
+}
+
+.banner{
+    width:100%;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:2.3rem;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+.list{
+    line-height:2;
+    font-size:1.1rem;
+}
+
+.divider{
+    margin:25px 0;
+    opacity:.6;
+}
+
+.info{
+    font-size:1rem;
+    line-height:1.8;
+}
+
+.credit{
+    margin-top:20px;
+    opacity:.7;
+    font-size:.85rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bubble b1"></div>
+<div class="bubble b2"></div>
+<div class="bubble b3"></div>
+
+<div class="card">
+
+    <img class="banner"
+    src="https://pin.it/408GMpihD"
+    alt="Sayaka">
+
+    <h1>DNI</h1>
+
+    <div class="list">
+        • queer<br>
+        • trans<br>
+        • non-binary<br>
+        • darkshippers<br>
+        • selfshippers<br>
+        • pedophilia<br>
+        • bestiality<br>
+        • incest<br>
+        • selfharm cf
+    </div>
+
+    <div class="divider">✦ ✦ ✦</div>
+
+    <div class="info">
+        <b>Do Not Interact</b> — («Не взаимодействовать»)<br><br>
+  
+    </div>
+
+    <div class="credit">
+        ♡ Sayaka Miki themed page ♡
+    </div>
+
+</div>
+
+</body>
+</html>
